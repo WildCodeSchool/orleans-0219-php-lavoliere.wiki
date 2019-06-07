@@ -13,6 +13,7 @@ Points d'amélioration :
 - Aimerait être encore plus productif!
 - Symfony 4.3 (toolbar)
 - Prendre plus de temps pour les décisions importantes
+- Que Sylvain achète des bonbons qui piquent cette fois-ci
 
 Focus à améliorer pendant le prochain sprint :
 - Prendre plus de temps pour les décisions importantes
