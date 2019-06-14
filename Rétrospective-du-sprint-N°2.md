@@ -20,8 +20,6 @@ Nouvelles fonctionnalités acquises.
 
 Panier compliqué à mettre en place.
 
-Sylvain râle beaucoup.
-
 
 
 
@@ -30,6 +28,9 @@ Sylvain râle beaucoup.
 Rangement du bureau.
 
 
+##Retour de la présentation du projet : 
+
+On doit revoir la cohérence du site concernant les boutons ainsi que les headers
 
 
 ##Un mot pour la fin :
