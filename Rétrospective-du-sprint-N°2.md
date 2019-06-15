@@ -16,19 +16,19 @@ Nouvelles fonctionnalités acquises.
 
 
 
-##Points négatifs :
+## Points négatifs :
 
 Panier compliqué à mettre en place.
 
 
 
 
-##Point à améliorer :
+## Point à améliorer :
 
 Rangement du bureau.
 
 
-##Retour de la présentation du projet : 
+## Retour de la présentation du projet : 
 
 On doit revoir la cohérence du site concernant les boutons ainsi que les headers
 
